@@ -8,7 +8,7 @@
 | Server logic | Postgres functions and Supabase Edge Functions | No separate server |
 | Hosting | Cloudflare Pages (Free) | Free subdomain |
 | Sign-in | Google via Supabase Auth | Avoids sending email |
-| PDF | Generated in the browser | No server cost |
+| PDF | The browser's "Save as PDF" print option | No library, no server cost |
 
 ```
 Phone browser ── React app (Cloudflare Pages)
@@ -36,6 +36,7 @@ Phone browser ── React app (Cloudflare Pages)
 - Share tokens are long and random; only their hash is stored. The tenant can revoke a link.
 - The landlord has no direct database access. An Edge Function checks the token, returns that one report and accepts responses.
 - Locked reports and their photos cannot be edited or deleted entry by entry. The tenant can delete a whole property and all its data.
+- A landlord's first answer for a photo is final.
 - Timestamps are set by the database, never by the phone.
 - The service role key stays in Edge Function secrets, never in the frontend or the repository.
 
