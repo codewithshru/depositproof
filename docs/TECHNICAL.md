@@ -6,12 +6,12 @@
 | Frontend | React, TypeScript, Vite, Tailwind CSS | Static site, simple to host |
 | Database, auth, storage | Supabase (Free) | One service for all three |
 | Server logic | Postgres functions and Supabase Edge Functions | No separate server |
-| Hosting | Cloudflare Pages (Free) | Free subdomain |
+| Hosting | Vercel (Hobby, free) | Free subdomain; `vercel.json` sends every path to the app. Non-commercial use only |
 | Sign-in | Google via Supabase Auth | Avoids sending email |
 | PDF | The browser's "Save as PDF" print option | No library, no server cost |
 
 ```
-Phone browser ── React app (Cloudflare Pages)
+Phone browser ── React app (Vercel)
                     ├── Supabase Auth      (tenant sign-in)
                     ├── Postgres with RLS  (tenant data)
                     ├── Storage, private   (photos)
@@ -46,7 +46,7 @@ Phone browser ── React app (Cloudflare Pages)
 - Limit: 40 photos per report.
 
 ## 5. Free tier limits
-Checked by web search on 2026-12-23, mostly from third-party pages. Confirm on the official pricing pages before building.
+Supabase figures checked by web search on 2026-12-23, mostly from third-party pages; Vercel on 2026-12-24. Confirm on the official pricing pages before relying on them.
 
 | Service | Limit | Effect on us |
 |---|---|---|
@@ -58,6 +58,9 @@ Checked by web search on 2026-12-23, mostly from third-party pages. Confirm on t
 | Supabase projects | 2 active | Use one |
 | Supabase idle | Pauses after 7 days | Restore from the dashboard before demos |
 | Supabase backups | None on Free | Export the database regularly |
+| Vercel data transfer | 100 GB a month | Not a concern; photos come from Supabase |
+| Vercel over the limit | The account can be paused | Watch the usage page |
+| Vercel use | Personal, non-commercial only | Charging users needs a paid plan or another host |
 
 Storage runs out first: at 30 photos a report, 1 GB holds roughly 160 reports.
 

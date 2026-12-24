@@ -8,7 +8,8 @@ DepositProof: tenants record a rented home's condition with photos, landlords co
 3. **Easy to explain.** A first-time user must understand each screen without help. Use plain words, no jargon.
 4. **Stay in scope.** Build only what `docs/PRODUCT.md` lists. Ask before adding features.
 5. **Stick to the stack** in `docs/TECHNICAL.md`. Ask before changing it.
-6. **No secrets in git.** Keys go in `.env` (ignored) or Supabase secrets. Commit a `.env.example` with names only.
+6. **No secrets in git.** Keys go in `.env` (ignored), Supabase secrets or Vercel environment variables. Commit a `.env.example` with names only.
+7. **Hosting is Vercel Hobby (free), for non-commercial use only.** Ask before adding anything that charges users.
 
 ## How to work
 - Follow the build phases in order; finish and check one before starting the next.

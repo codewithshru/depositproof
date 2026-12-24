@@ -31,8 +31,8 @@ docs/           product and technical notes
 7. **Authentication → URL Configuration:** Site URL `http://localhost:5173`, Redirect URL `http://localhost:5173/**`.
 8. `npm run dev`
 
-## Deploy (Cloudflare Pages)
-Connect this repository, set build command `npm run build`, output folder `dist`, and add the two variables from `.env`. Then add the live address to the Supabase Site URL and Redirect URLs (`https://your-site.pages.dev/**`), and to the Google client's authorised origins.
+## Deploy (Vercel)
+Import this repository at https://vercel.com (framework: Vite) and add the two variables from `.env` before deploying. Then add the live address to the Supabase Site URL and Redirect URLs (`https://your-site.vercel.app/**`), and to the Google client's authorised origins. The free Hobby plan is for non-commercial use only.
 
 ## Documents
 
