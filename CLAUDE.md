@@ -27,3 +27,25 @@ DepositProof: tenants record a rented home's condition with photos, landlords co
 - Commit and push directly to `main` after each finished, working piece of work.
 - Never force push.
 - Keep the repository private unless the user asks to make it public.
+
+## Progress so far (as of 2026-12-25)
+Keep this section current after each finished piece of work.
+
+### Done
+- Docs written: `docs/PRODUCT.md`, `docs/TECHNICAL.md`, `README.md`.
+- App set up (React, TypeScript, Vite, Tailwind) with Google sign-in code.
+- Screens coded: home, my properties, add property, property and rooms, add entry, review and share, landlord view, comparison, privacy, not found.
+- Features coded: photo resizing, 40 photo limit, share link and turning it off, move-out check, delete property, save as PDF through the browser's print.
+- Database script `supabase/migrations/0001_init.sql` and Edge Function `supabase/functions/shared` written.
+- Hosting switched from the earlier choice to Vercel (`vercel.json`; privacy page names Vercel).
+- `npm run build` passes (checked 2026-12-25).
+
+### Not done
+- Supabase project setup: run the database script, deploy the `shared` function, turn on Google sign-in, create `.env` (steps in `README.md`).
+- Deploy to Vercel.
+- Run the app against a real database. No screen that needs data has been tested.
+- The tests in section 7 of `docs/TECHNICAL.md`, including a real phone upload.
+- Ask 10 renters (section 10 of `docs/PRODUCT.md`) and competitor research.
+
+### Next step
+Set up Supabase, then test each build phase in order starting with phase 1.
