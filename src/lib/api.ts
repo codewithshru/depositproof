@@ -144,7 +144,7 @@ export async function revokeShare(reportId: string) {
 }
 
 export async function sharedReport(token: string, reviewerName?: string, responses?: Answer[]): Promise<SharedReport> {
-  const { data, error } = await db().functions.invoke('shared', { body: { token, reviewerName, responses } })
+  const { data, error } = await db().functions.invoke('swift-worker', { body: { token, reviewerName, responses } })
   if (error) {
     const body = await error.context?.json?.().catch(() => null)
     throw new Error(body?.error ?? 'Could not reach the server. Please try again.')

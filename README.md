@@ -25,7 +25,7 @@ docs/           product and technical notes
 1. `npm install`
 2. Create a free project at https://supabase.com.
 3. **SQL Editor:** paste all of `supabase/migrations/0001_init.sql` and run it once.
-4. **Edge Functions → Deploy a new function → Via editor:** name it `shared`, paste `supabase/functions/shared/index.ts`, deploy, then turn **off** "Verify JWT" in the function's settings.
+4. **Edge Functions → Deploy a new function → Via editor:** name it `swift-worker` (the name the app calls), paste `supabase/functions/shared/index.ts`, deploy, then turn **off** "Verify JWT" in the function's settings.
 5. Copy `.env.example` to `.env` and add the project URL and publishable key.
 6. **Authentication → Sign In / Providers → Google:** enable it with a Google OAuth client ID and secret. Add the callback URL shown there to the Google client.
 7. **Authentication → URL Configuration:** Site URL `http://localhost:5173`, Redirect URL `http://localhost:5173/**`.

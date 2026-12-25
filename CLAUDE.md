@@ -41,7 +41,7 @@ Keep this section current after each finished piece of work.
 - `npm run build` passes (checked 2026-12-25).
 
 ### Not done
-- Supabase project setup: run the database script, deploy the `shared` function, turn on Google sign-in, create `.env` (steps in `README.md`).
+- Supabase project setup: run the database script, deploy the `swift-worker` function (code in `supabase/functions/shared`), turn on Google sign-in, create `.env` (steps in `README.md`).
 - Deploy to Vercel.
 - Run the app against a real database. No screen that needs data has been tested.
 - The tests in section 7 of `docs/TECHNICAL.md`, including a real phone upload.
