@@ -4,7 +4,7 @@
 
 Tenants record the condition of a rented home at move-in, the landlord confirms it through a link, and both sides have the same dated record at move-out.
 
-**Status:** code written; Supabase setup and deployment are pending.
+**Status:** live at https://depositproof-nu.vercel.app; testing on phones is pending.
 
 ## Folders
 

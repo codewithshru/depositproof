@@ -44,9 +44,9 @@ Keep this section current after each finished piece of work.
 
 ### Not done
 - (Done) On 2026-12-25 the user tested the features locally, including the share link, and reported that everything works.
-- Deploy to Vercel, then add the live address in Supabase and Google.
+- (Done) Deployed at https://depositproof-nu.vercel.app (each push to `main` redeploys); live address added in Supabase and Google.
 - The tests in section 7 of `docs/TECHNICAL.md`, including a real phone upload.
 - Ask 10 renters (section 10 of `docs/PRODUCT.md`) and competitor research.
 
 ### Next step
-Deploy to Vercel, then test on a real phone.
+Test the live site on a real phone over mobile data.
