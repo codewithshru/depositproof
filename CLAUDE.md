@@ -39,13 +39,14 @@ Keep this section current after each finished piece of work.
 - Database script `supabase/migrations/0001_init.sql` and Edge Function `supabase/functions/shared` written.
 - Hosting switched from the earlier choice to Vercel (`vercel.json`; privacy page names Vercel).
 - `npm run build` passes (checked 2026-12-25).
+- Supabase set up (project `tlkggsbpcpfurxppfkkp`, Seoul): database script run, landlord function deployed as `swift-worker` with "Verify JWT" off and using the new secret key, Google sign-in turned on, local URLs set, `.env` created.
+- A fake share token gets "Link not found" from the deployed function (checked 2026-12-25). The app starts locally.
 
 ### Not done
-- Supabase project setup: run the database script, deploy the `swift-worker` function (code in `supabase/functions/shared`), turn on Google sign-in, create `.env` (steps in `README.md`).
-- Deploy to Vercel.
-- Run the app against a real database. No screen that needs data has been tested.
+- Confirm sign-in and each screen with real data, phase by phase.
+- Deploy to Vercel, then add the live address in Supabase and Google.
 - The tests in section 7 of `docs/TECHNICAL.md`, including a real phone upload.
 - Ask 10 renters (section 10 of `docs/PRODUCT.md`) and competitor research.
 
 ### Next step
-Set up Supabase, then test each build phase in order starting with phase 1.
+Test on the computer: sign in, add a property and photos, share, answer as the landlord, do the move-out check, save the PDF.
