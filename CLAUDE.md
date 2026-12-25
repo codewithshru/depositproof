@@ -43,10 +43,10 @@ Keep this section current after each finished piece of work.
 - A fake share token gets "Link not found" from the deployed function (checked 2026-12-25). The app starts locally.
 
 ### Not done
-- Confirm sign-in and each screen with real data, phase by phase.
+- (Done) On 2026-12-25 the user tested the features locally, including the share link, and reported that everything works.
 - Deploy to Vercel, then add the live address in Supabase and Google.
 - The tests in section 7 of `docs/TECHNICAL.md`, including a real phone upload.
 - Ask 10 renters (section 10 of `docs/PRODUCT.md`) and competitor research.
 
 ### Next step
-Test on the computer: sign in, add a property and photos, share, answer as the landlord, do the move-out check, save the PDF.
+Deploy to Vercel, then test on a real phone.
