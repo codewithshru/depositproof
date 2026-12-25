@@ -38,7 +38,7 @@ Phone browser ── React app (Vercel)
 - Locked reports and their photos cannot be edited or deleted entry by entry. The tenant can delete a whole property and all its data.
 - A landlord's first answer for a photo is final.
 - Timestamps are set by the database, never by the phone.
-- The service role key stays in Edge Function secrets, never in the frontend or the repository.
+- The secret key stays in Edge Function secrets, never in the frontend or the repository.
 
 ## 4. Photos
 - Resize in the browser to at most 1600 px on the long side, JPEG, target 200 KB.

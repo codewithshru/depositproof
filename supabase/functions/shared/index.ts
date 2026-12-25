@@ -1,7 +1,9 @@
 // Landlord access: returns one shared report for a valid token and saves responses.
 import { createClient } from 'npm:@supabase/supabase-js@2'
 
-const db = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!)
+// SUPABASE_SECRET_KEYS is a JSON list of the project's secret keys, filled in by Supabase
+const secretKey = JSON.parse(Deno.env.get('SUPABASE_SECRET_KEYS')!).default
+const db = createClient(Deno.env.get('SUPABASE_URL')!, secretKey)
 
 const cors = {
   'Access-Control-Allow-Origin': '*',
